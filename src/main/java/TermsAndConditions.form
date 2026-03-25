@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<Form version="1.3" maxVersion="1.9" type="org.netbeans.modules.form.forminfo.JFrameFormInfo">
+  <Properties>
+    <Property name="defaultCloseOperation" type="int" value="2"/>
+    <Property name="preferredSize" type="java.awt.Dimension" editor="org.netbeans.beaninfo.editors.DimensionEditor">
+      <Dimension value="[425, 300]"/>
+    </Property>
+  </Properties>
+  <SyntheticProperties>
+    <SyntheticProperty name="formSizePolicy" type="int" value="1"/>
+    <SyntheticProperty name="generateCenter" type="boolean" value="false"/>
+  </SyntheticProperties>
+  <AuxValues>
+    <AuxValue name="FormSettings_autoResourcing" type="java.lang.Integer" value="0"/>
+    <AuxValue name="FormSettings_autoSetComponentName" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_generateFQN" type="java.lang.Boolean" value="true"/>
+    <AuxValue name="FormSettings_generateMnemonicsCode" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_i18nAutoMode" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_layoutCodeTarget" type="java.lang.Integer" value="1"/>
+    <AuxValue name="FormSettings_listenerGenerationStyle" type="java.lang.Integer" value="3"/>
+    <AuxValue name="FormSettings_variablesLocal" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_variablesModifier" type="java.lang.Integer" value="2"/>
+  </AuxValues>
+
+  <Layout>
+    <DimensionLayout dim="0">
+      <Group type="103" groupAlignment="0" attributes="0">
+          <Component id="jPanel1" alignment="0" max="32767" attributes="0"/>
+      </Group>
+    </DimensionLayout>
+    <DimensionLayout dim="1">
+      <Group type="103" groupAlignment="0" attributes="0">
+          <Component id="jPanel1" alignment="0" max="32767" attributes="0"/>
+      </Group>
+    </DimensionLayout>
+  </Layout>
+  <SubComponents>
+    <Container class="javax.swing.JPanel" name="jPanel1">
+      <Properties>
+        <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="8f" green="92" red="4f" type="rgb"/>
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="8f" green="92" red="4f" type="rgb"/>
+        </Property>
+        <Property name="preferredSize" type="java.awt.Dimension" editor="org.netbeans.beaninfo.editors.DimensionEditor">
+          <Dimension value="[425, 300]"/>
+        </Property>
+      </Properties>
+
+      <Layout>
+        <DimensionLayout dim="0">
+          <Group type="103" groupAlignment="0" attributes="0">
+              <Group type="102" alignment="0" attributes="0">
+                  <EmptySpace max="-2" attributes="0"/>
+                  <Component id="TCScroll" pref="388" max="32767" attributes="0"/>
+                  <EmptySpace max="-2" attributes="0"/>
+              </Group>
+          </Group>
+        </DimensionLayout>
+        <DimensionLayout dim="1">
+          <Group type="103" groupAlignment="0" attributes="0">
+              <Group type="102" alignment="0" attributes="0">
+                  <EmptySpace max="-2" attributes="0"/>
+                  <Component id="TCScroll" pref="288" max="32767" attributes="0"/>
+                  <EmptySpace max="-2" attributes="0"/>
+              </Group>
+          </Group>
+        </DimensionLayout>
+      </Layout>
+      <SubComponents>
+        <Container class="javax.swing.JScrollPane" name="TCScroll">
+          <Properties>
+            <Property name="horizontalScrollBarPolicy" type="int" value="31"/>
+          </Properties>
+
+          <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
+          <SubComponents>
+            <Container class="javax.swing.JPanel" name="jPanel2">
+              <Properties>
+                <Property name="preferredSize" type="java.awt.Dimension" editor="org.netbeans.beaninfo.editors.DimensionEditor">
+                  <Dimension value="[425, 900]"/>
+                </Property>
+              </Properties>
+
+              <Layout>
+                <DimensionLayout dim="0">
+                  <Group type="103" groupAlignment="0" attributes="0">
+                      <Group type="102" attributes="0">
+                          <Group type="103" groupAlignment="0" attributes="0">
+                              <Group type="102" attributes="0">
+                                  <EmptySpace min="-2" pref="14" max="-2" attributes="0"/>
+                                  <Component id="jLabel2" min="-2" max="-2" attributes="0"/>
+                              </Group>
+                              <Group type="102" alignment="0" attributes="0">
+                                  <EmptySpace min="-2" pref="64" max="-2" attributes="0"/>
+                                  <Component id="jLabel1" min="-2" max="-2" attributes="0"/>
+                              </Group>
+                          </Group>
+                          <EmptySpace pref="51" max="32767" attributes="0"/>
+                      </Group>
+                  </Group>
+                </DimensionLayout>
+                <DimensionLayout dim="1">
+                  <Group type="103" groupAlignment="0" attributes="0">
+                      <Group type="102" alignment="0" attributes="0">
+                          <EmptySpace min="-2" pref="18" max="-2" attributes="0"/>
+                          <Component id="jLabel1" min="-2" max="-2" attributes="0"/>
+                          <EmptySpace type="separate" max="-2" attributes="0"/>
+                          <Component id="jLabel2" min="-2" max="-2" attributes="0"/>
+                          <EmptySpace max="32767" attributes="0"/>
+                      </Group>
+                  </Group>
+                </DimensionLayout>
+              </Layout>
+              <SubComponents>
+                <Component class="javax.swing.JLabel" name="jLabel1">
+                  <Properties>
+                    <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                      <Font name="Serif" size="14" style="1"/>
+                    </Property>
+                    <Property name="text" type="java.lang.String" value="JeaDyan Residences: Terms And Conditions"/>
+                  </Properties>
+                </Component>
+                <Component class="javax.swing.JLabel" name="jLabel2">
+                  <Properties>
+                    <Property name="text" type="java.lang.String" value="&lt;html&gt;      &lt;b&gt;1. Booking and Reservations&lt;/b&gt;     &lt;ul&gt;         &lt;li&gt;One valid ID and a reservation fee are required to secure &lt;br&gt; a unit.&lt;/li&gt;         &lt;li&gt;Bookings are only confirmed once the system issues a  &lt;br&gt;digital confirmation receipt.&lt;/li&gt;     &lt;/ul&gt;      &lt;b&gt;2. Payment Terms&lt;/b&gt;     &lt;ul&gt;         &lt;li&gt;Billing is issued on a prepaid basis. Tenants will receive &lt;br&gt; their monthly bill every 5th of the month, covering &lt;br&gt; the upcoming occupancy period.&lt;/li&gt;         &lt;li&gt;The due date for payment is on the 19th day of the same &lt;br&gt; month, or fourteen (14) days after the billing date,  &lt;br&gt;whichever applies.&lt;/li&gt;         &lt;li&gt;Accepted payment methods include bank transfers,  &lt;br&gt;credit/debit cards, and integrated e-wallets.&lt;/li&gt;         &lt;li&gt;Late payments will incur a 5% weekly surcharge based on &lt;br&gt; the outstanding balance.&lt;/li&gt;         &lt;li&gt;For new tenants, prorated charges will apply only to the &lt;br&gt; initial days of occupancy, depending on the  &lt;br&gt;move-in date. Succeeding months will follow  &lt;br&gt;the standard prepaid billing cycle.&lt;/li&gt;     &lt;/ul&gt;      &lt;b&gt;3. Use of Property&lt;/b&gt;     &lt;ul&gt;         &lt;li&gt;Units are for residential purposes only. Commercial  &lt;br&gt;activities are prohibited.&lt;/li&gt;     &#xa;&lt;li&gt;Visitors are allowed, but must be accompanied to sign&lt;br&gt; on the lobby&apos;s&#xa; visitor form by the occupant and are &lt;br&gt; only allowed to stay one  day and one night.&lt;/li&gt;     &lt;li&gt;The number of occupants must not exceed the maximum &lt;br&gt; capacity specified for the room type.&lt;/li&gt;       &lt;li&gt;Sub-leasing the unit to third parties is strictly forbidden.&lt;/li&gt;     &lt;/ul&gt;      &lt;b&gt;4. Maintenance and Damages&lt;/b&gt;     &lt;ul&gt;         &lt;li&gt;Tenants are responsible for maintaining the cleanliness &lt;br&gt; of the unit.&lt;/li&gt;         &lt;li&gt;Any damages to the property or provided furniture beyond &lt;br&gt; &quot;normal wear and tear&quot; will be charged based &lt;br&gt;on the damage.&lt;/li&gt;     &lt;/ul&gt;      &lt;b&gt;5. Security and Conduct&lt;/b&gt;     &lt;ul&gt;         &lt;li&gt;Tenants must adhere to the condominium association&#x2019;s  &lt;br&gt;house rules regarding noise, trash disposal, and use of  &lt;br&gt;common areas (pool, gym, etc.).&lt;/li&gt;         &lt;li&gt;Management reserves the right to terminate the lease for &lt;br&gt; illegal activities or repeated violations of conduct.&lt;/li&gt;     &lt;/ul&gt;      &lt;b&gt;6. Data Privacy&lt;/b&gt;     &lt;ul&gt;         &lt;li&gt;By using this system, you agree that your personal data  &lt;br&gt;(name, contact info, and payment history) will be stored &lt;br&gt; securely for rental management purposes.&lt;/li&gt;     &lt;/ul&gt;  &lt;/html&gt;"/>
+                  </Properties>
+                </Component>
+              </SubComponents>
+            </Container>
+          </SubComponents>
+        </Container>
+      </SubComponents>
+    </Container>
+  </SubComponents>
+</Form>
