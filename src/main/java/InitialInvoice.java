@@ -14,7 +14,7 @@ public class InitialInvoice extends javax.swing.JFrame {
     private String RAFCurrentAddress;
     private String EmploymentStatus;
     private String SalaryRange;
-    private String SpecialSector;
+    private String SpecialSector;//dsdsdsdsdsdsds
     private String RentalType;
     private String PaymentPlan;
     private String PaymentMode;
